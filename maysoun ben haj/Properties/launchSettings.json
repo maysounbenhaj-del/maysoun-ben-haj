@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "maysoun ben haj": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
